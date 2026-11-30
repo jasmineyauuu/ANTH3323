@@ -1,0 +1,1 @@
+把更新包解壓到原 qgis2web 匯出資料夾，合併 data 並保留大型底圖。若之前解壓過含 interview_text 的版本，請將舊 interview_text 資料夾移出網站發布目錄，再部署。打開 index.html。

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>訪談閱覽室｜東涌檔案</title>
+<style>
+:root{color-scheme:light;--ink:#342b21;--paper:#faf0d9;--gold:#9c744e;--jacket:#334a3c}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 45% 10%,#eae4d6,#d9cfbd);font:16px/1.65 system-ui,sans-serif}
+main{max-width:1220px;margin:auto;padding:clamp(14px,4vw,48px)}
+h1,h2,h3{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif}
+h1{font-size:clamp(23px,3vw,34px);margin:0 0 18px}
+.shelf{display:flex;flex-wrap:wrap;gap:7px;padding:0 12px}
+button{font:inherit;cursor:pointer}
+.shelf button{background:#e3d4b8;color:#40382d;border:1px solid #a99170;border-bottom:0;border-radius:7px 7px 0 0;padding:7px 14px;font-size:14px}
+.shelf button[aria-pressed=true]{background:var(--jacket);color:#fff9e7;border-color:var(--jacket)}
+.book{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);background:var(--jacket);padding:10px 11px 13px;border-radius:12px;box-shadow:0 20px 35px #49352135,0 3px 5px #382a20a0}
+.contents,.leaf{position:relative;padding:clamp(19px,4vw,48px);min-width:0;min-height:435px}
+.contents{border-radius:5px 1px 1px 6px;background:linear-gradient(90deg,#ead9b8 0%,#f4e6cb 7%,#f7e8cb 87%,#c8ac81 100%);border-right:1px solid #ab8f6b}
+.leaf{border-radius:1px 5px 6px 1px;background:linear-gradient(90deg,#cbb088 0%,#f6e7c8 4%,var(--paper) 12%,#fbf2de 96%,#eadcbd 100%);box-shadow:3px 2px 0 #bb9e76,5px 4px 0 #e1ccaa;display:flex;flex-direction:column;transform-origin:left center}
+.contents h2{margin:1px 0 14px;font-size:clamp(21px,3vw,32px)}
+.meta{font-size:12px;color:#69543e;letter-spacing:.08em;margin:0}
+.toc{display:grid;gap:3px}
+.toc button{text-align:left;color:#534029;background:none;border:0;border-bottom:1px solid #b79d7555;padding:9px 8px;width:100%;font-size:14px}
+.toc button[aria-current=true]{background:#d9c29b80;color:#2b3f30;font-weight:700}
+.leaf h3{font-size:clamp(22px,3.2vw,36px);line-height:1.4;margin:10px 0 17px}
+#reading{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif;font-size:clamp(17px,2vw,21px);line-height:1.95;margin:0 0 24px}
+.turn{margin-top:auto;padding-top:15px;border-top:1px solid #b6997255;display:flex;justify-content:space-between;align-items:center;gap:7px;color:#63503a;font-size:13px}
+.turn button{color:#344b3b;background:#faf0d9;border:1px solid #ae9778;border-radius:4px;padding:5px 9px}
+.turn button:disabled{opacity:.35;cursor:default}
+:focus-visible{outline:2px solid #714a26;outline-offset:3px}
+@media(max-width:690px){.book{grid-template-columns:1fr}.contents,.leaf{min-height:0}.leaf{min-height:315px}.contents{border-right:0;border-bottom:1px solid #aa906b}.shelf{gap:4px;padding:0 5px}.shelf button{padding:5px 8px}}
+</style></head>
+<body><main><h1>訪談閱覽室</h1><nav class="shelf" id="shelf" aria-label="選擇村落"></nav>
+<div class="book"><section class="contents" aria-label="篇章目錄"><p class="meta" id="meta"></p><h2 id="village"></h2><nav class="toc" id="toc" aria-label="選擇篇章"></nav></section>
+<article class="leaf" id="leaf"><p class="meta">訪談節選與整理</p><h3 id="chapter"></h3><p id="reading"></p><div class="turn"><button type="button" id="back">← 上一頁</button><span id="position" aria-live="polite"></span><button type="button" id="forward">下一頁 →</button></div></article></div></main>
+<script>
+const records=[["D02", "上嶺皮村", [["一間士多，兩代人的生活", "訪談記下了一間經營多年的士多。店主曾到西區採辦貨品，也在大嶼山代售食品。子女長大後多在村外工作和居住，有些只在過節時回來。"], ["分田之外，還要照顧祖先", "受訪者說，分家時兄弟大致平分，長子有時多分田地，也承擔供奉祖先的責任。祖先神位放在長子家中，其他兄弟會到那裡拜祭。"], ["新娘出門前的歌", "一位長者回憶，婚事多由媒人介紹，兩家先對時辰八字。出嫁前，新娘會唱「喊歌仔」，家中的嫂嬸和鄰居也可能陪唱。"], ["年節裡的侯王廟", "村民過節會到侯王廟拜祭，有人也會在家中安裝設備、動土前去擇日。訪談提到，除了在家祭拜，也會帶金銀衣紙、元寶和肉類到廟裡。"]]], ["D03", "下嶺皮村", [["得閒回村，平日各自生活", "一位長者退休後獨居於重建的祖屋。他曾在船上和小輪工作多年，子孫則在市區居住，多在年節時回東涌。"], ["滿月酒辦了兩次", "一個家庭先在香港擺滿月酒招待親友，翌日再回村拜祖先，請親戚和村中長者吃飯。村公所開了五圍，用大灶煮飯炒菜，來客給小孩封利是。"], ["村口的大王爺", "受訪者回憶，村民以往進出村落會經過如今大王爺神位所在的位置。過時過節，有人帶香燭、酒、燒肉和果品來拜祭。"], ["長子多分一份香燈錢", "一位受訪者形容，兄弟分家原則上平均分配，長子會多得一份香燈錢。這段訪談也記下未出嫁女兒如何居住，以及她對處置祖業的意見如何受到重視。"]]], ["D04", "黃家圍村", [["沿東涌道看村口神位", "田野記錄描述了一座用花崗岩和紅磚砌成的神位。石碑前插着香燭，前面放了三隻小杯，兩側還記下了白色花樣和紅色裝飾。"], ["木箱裡的一炷香", "另一處村口神位以木箱搭成，朝向東涌道。記錄者看到小香爐、殘香和供品，連木箱頂向前傾斜的樣子也寫了下來。"], ["通往下嶺皮的路", "記錄提到，黃家圍村內沒有廟宇和祠堂，通往下嶺皮的路上則有三村聯合公所。村口神位、公所和侯王廟，分別在村民生活中有不同用途。"]]], ["D06", "石榴埔村", [["祠堂裡也放着碗筷", "一位受訪者指出，住宅旁的眾屋就是羅氏祠堂，裡面供有歷代祖先神位，也放着桌椅、碗筷和碟盤。"], ["先拜伯公，再入祠堂", "訪談記下了一次祭祀。村民先到祠堂旁拜伯公，再進祠堂拜祭，帶來的供品包括雞、豬肉、茶果、酒和香燭。"], ["同姓的人，有不同祖先", "村代表說，村內多戶姓羅，但不全屬於同一太公。上、下兩村各自設有大王爺和伯公神位；下村的祠堂也有自己的歸屬。"], ["一到侯王誕，村裡又熱鬧起來", "村代表回憶，侯王誕期間，有些在外工作的村民會請假回來。村民籌錢參與炮會，擲聖杯由廟祝主持。"]]], ["D08", "莫家村", [["三房人，各有自己的祭祖路線", "村代表說，莫氏始祖有三名兒子，後人分成三房。清明和重陽時，族人先到始祖墓拜祭，再分房祭各自的二世祖。"], ["祠堂倒塌之後", "訪談抄錄了莫裕生堂的重建碑文。舊祠堂倒塌後，族人籌款重修，工程曾因資金不足而中斷，後來才得以動工。"], ["晚飯分兩桌", "有一晚，記錄者到村民家中吃飯。大人一桌，小孩一桌。飯後有人收拾碗碟，有人掃地，有人上樓玩電子遊戲。"], ["結婚時另取一個名字", "受訪者說，村中男子滿月時取月名，成婚時有時按字輩再取婚名。婚名寫在紅紙上，可貼在祠堂，平日較少使用。"]]]];
+const el=id=>document.getElementById(id);
+const button=(text,action)=>{const b=document.createElement('button');b.type='button';b.textContent=text;b.addEventListener('click',action);return b;};
+let volume=0, page=0, animation;
+function read(index, direction=0){
+ const chapters=records[volume][2];
+ if(index<0 || index>=chapters.length)return;
+ page=index;
+ const [title,body]=chapters[page];
+ el('chapter').textContent=title;
+ el('reading').textContent=body;
+ el('position').textContent=(page+1)+' / '+chapters.length;
+ el('back').disabled=page===0;
+ el('forward').disabled=page===chapters.length-1;
+ Array.from(el('toc').children).forEach((b,i)=>b.setAttribute('aria-current',String(i===page)));
+ if(direction && !matchMedia('(prefers-reduced-motion: reduce)').matches && el('leaf').animate){
+   animation?.cancel();
+   animation=el('leaf').animate([{transform:'perspective(1100px) rotateY('+(-direction*12)+'deg)',opacity:.55},{transform:'none',opacity:1}],{duration:300,easing:'ease-out'});
+ }
+}
+function openVolume(i){
+ volume=i;
+ const [code,name,chapters]=records[i];
+ el('meta').textContent=code+' · 篇章目錄';
+ el('village').textContent=name;
+ Array.from(el('shelf').children).forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ el('toc').replaceChildren(...chapters.map(([title],j)=>button(title,()=>read(j,Math.sign(j-page)))));
+ read(0);
+}
+records.forEach(([,name],i)=>el('shelf').append(button(name,()=>openVolume(i))));
+el('back').addEventListener('click',()=>read(page-1,-1));
+el('forward').addEventListener('click',()=>read(page+1,1));
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName))return;
+ if(e.key==='ArrowLeft')read(page-1,-1);
+ if(e.key==='ArrowRight')read(page+1,1);
+});
+const request = new URLSearchParams(location.search);
+const requestedVolume = request.get('village');
+openVolume(Math.max(0, records.findIndex(([code]) => code === requestedVolume)));
+const requestedChapter = Number(request.get('chapter'));
+if (Number.isInteger(requestedChapter) && requestedChapter >= 1) read(requestedChapter - 1);
+</script></body></html>

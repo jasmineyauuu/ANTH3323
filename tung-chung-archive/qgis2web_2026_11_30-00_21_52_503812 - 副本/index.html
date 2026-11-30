@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>東涌檔案｜歷史照片與村落訪談</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f6f1;color:#26312d;font:15px/1.55 system-ui,"Microsoft JhengHei",sans-serif}
+header{background:#fffdf9;border-bottom:1px solid #e2dfd6}
+.wrap{max-width:1500px;margin:auto;padding:0 clamp(14px,4vw,62px)}
+header .wrap{padding-top:23px;padding-bottom:19px}
+.kicker{margin:0;color:#78634a;font-size:11px;font-weight:700;letter-spacing:.18em}
+h1{margin:4px 0;font:700 clamp(28px,4vw,44px)/1.25 "Noto Serif TC","Songti TC",serif}
+nav{display:flex;align-items:center;gap:6px;padding:15px 0 11px}
+nav a{padding:7px 15px;border-radius:6px;color:#355c50;text-decoration:none;font-weight:600}
+nav a[aria-current=true]{background:#355c50;color:#fff}
+#open-source{margin-left:auto;color:#355c50;font-size:13px;text-underline-offset:3px}
+iframe{width:100%;height:max(640px,calc(100dvh - 164px));display:block;border:1px solid #dedbd0;border-radius:10px;background:white;margin-bottom:20px}
+@media(max-width:570px){nav a{padding:7px 9px}iframe{height:75dvh}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><p class="kicker">ANTH 3323B</p><h1>東涌檔案</h1></div></header>
+<main class="wrap">
+<nav aria-label="檔案分頁">
+<a href="#photos" data-view="photos">影像檔案室</a>
+<a href="#villages" data-view="villages">村落訪談</a>
+<a href="#interviews" data-view="interviews">訪談閱覽室</a>
+<a href="#themes" data-view="themes">村落檔案櫃</a>
+<a id="open-source" target="_blank" rel="noopener">在新分頁開啟</a>
+</nav>
+<iframe id="archive-view" title="東涌檔案"></iframe>
+</main>
+<script>
+const sources={
+  photos:['photos.html','東涌歷史照片檔案'],
+  villages:['villages.html','東涌村落地圖與訪談'],
+  interviews:['interviews.html','東涌訪談閱覽室'],
+  themes:['themes.html','東涌村落檔案櫃']
+};
+const frame=document.getElementById('archive-view');
+function selectArchive(){
+  const key=['villages','interviews','themes'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'photos';
+  const [url,title]=sources[key];
+  frame.title=title;
+  if(frame.getAttribute('src')!==url) frame.src=url;
+  document.getElementById('open-source').href=url;
+  document.querySelectorAll('[data-view]').forEach(tab=>tab.setAttribute('aria-current',String(tab.dataset.view===key)));
+}
+window.addEventListener('hashchange',selectArchive);
+selectArchive();
+</script>
+</body>
+</html>
