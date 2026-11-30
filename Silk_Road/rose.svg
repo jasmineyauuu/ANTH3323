@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+<g fill="none" stroke="#6a593c"><circle cx="90" cy="90" r="68"/><circle cx="90" cy="90" r="62" stroke-dasharray="1 4"/><circle cx="90" cy="90" r="49"/><path d="M37 37l106 106m0-106L37 143M24 90h132M90 24v132" opacity=".45"/></g>
+<path d="m90 28 12 49 50 13-50 12-12 50-12-50-50-12 50-13Z" fill="#f2deaf" stroke="#6a593c"/>
+<path d="m90 28 12 49-12 13zm62 62-50 12-12-12zm-62 62-12-50 12-12zm-62-62 50-13 12 13z" fill="#8b4937"/>
+<circle cx="90" cy="90" r="5" fill="#453929"/>
+<g fill="#51422e" text-anchor="middle" font-family="Georgia" font-size="12"><text x="90" y="15">N</text><text x="90" y="174">S</text><text x="169" y="94">E</text><text x="11" y="94">W</text></g></svg>

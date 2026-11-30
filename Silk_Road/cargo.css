@@ -1,0 +1,76 @@
+.atlas-intro[hidden] { display: none; }
+.cargo-scene {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 44px max(5vw, 20px) 34px;
+  background-color: #352319;
+  background-image: radial-gradient(ellipse at 82% 0%, #bd996c55, transparent 48%),
+    repeating-linear-gradient(0deg, #130d0a44 0 2px, transparent 3px 57px, #d5ac741e 58px 59px),
+    url("paper.svg"), linear-gradient(105deg,#291b15,#5a3c2a 56%,#2c2019);
+  color: #f4e3c0;
+}
+.cargo-heading, .cargo-shelf, .cargo-foot { position: relative; max-width: 1050px; margin: 0 auto; }
+.cargo-heading { padding-bottom: 29px; }
+.cargo-kicker { letter-spacing: .28em; font-size: 10px; color: #dfbd80; font-weight: bold; }
+.cargo-heading h1 { color: #f7e9cb; margin: 10px 0; font-size: clamp(40px, 6vw, 78px); letter-spacing: .15em; }
+.cargo-heading p { color: #ead6af; font-size: 14px; line-height: 1.7; margin: 0; }
+.porthole {
+  position: absolute; right: max(8vw, 26px); top: 27px; z-index: -1;
+  width: clamp(105px,17vw,192px); aspect-ratio: 1; border-radius: 50%;
+  border: 11px solid #977447; outline: 2px solid #d1af72;
+  box-shadow: 0 4px 20px #130d0b, inset 0 0 18px #243633;
+  background: linear-gradient(#adc4ae 52%,#5d8a83 53%,#385c59);
+  opacity: .72; overflow: hidden;
+}
+.porthole span { display:block; width: 100%; height: 100%; background: repeating-linear-gradient(168deg, transparent 0 10px, #e8e6bf55 11px 12px, transparent 13px 17px); clip-path: inset(52% 0 0); }
+.cargo-shelf {
+  display: grid; grid-template-columns: repeat(3,minmax(0,1fr));
+  background: #211612;
+  border: 10px solid #785236;
+  border-bottom-width: 14px;
+  box-shadow: 0 14px 35px #100b08b3, 0 0 0 1px #c39765;
+}
+.cargo-object {
+  position: relative; display: flex; flex-direction: column; align-items: center;
+  min-width: 0; width: 100%; padding: 11px 10px 15px;
+  border-right: 5px solid #705034; border-bottom: 8px solid #8b613d;
+  background: radial-gradient(ellipse at 51% 67%,#8d623e,#3e291d 67%,#2a1c16);
+  transition: background .2s, box-shadow .2s;
+}
+.cargo-object:nth-child(3n) { border-right: 0; }
+.cargo-object:nth-child(n+4) { border-bottom: 0; }
+.cargo-object:hover, .cargo-object:focus-visible { box-shadow: inset 0 0 0 2px #f4c889; z-index: 1; }
+.cargo-number { position: absolute; left: 12px; top: 11px; font: 12px Georgia,serif; color: #f1c998; }
+.cargo-art { width: min(100%,200px); display: block; transition: transform .2s; }
+.cargo-object:hover .cargo-art { transform: translateY(-5px); }
+.cargo-art svg { width: 100%; display: block; }
+.cargo-tag {
+  position: relative; display: grid; gap: 3px; width: min(100%,215px);
+  padding: 8px 25px 9px 12px; text-align: left; color: #3d2b1f;
+  background: #ead0a1 url("paper.svg"); border: 1px solid #bf945f;
+  box-shadow: 2px 4px 6px #150c08a3;
+}
+.cargo-tag small { font-size: 10px; color: #725139; }
+.cargo-tag strong { font-size: 14px; font-weight: 600; }
+.cargo-tag > span { position: absolute; right: 9px; bottom: 10px; color: #813e2d; }
+.cargo-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-top: 22px; color: #dbc095; font-size: 11px; }
+.cargo-foot button { border: 1px solid #c69e68; background: #e6c896; color: #382719; padding: 10px 15px; white-space: nowrap; }
+.cargo-record { border-top: 1px solid #bb9e72; padding: 14px 0 18px; }
+.cargo-record-meta { font-size: 10px; color: #754c36; }
+.cargo-record h3 { font: 19px Georgia,serif; margin: 7px 0; }
+.cargo-record details { margin: 10px 0; }
+.cargo-record summary { cursor: pointer; color: #6d422c; font-size: 12px; }
+.cargo-record p { margin: 7px 0; }
+@media (max-width:600px) {
+  nav { height: auto; min-height: 44px; flex-wrap: wrap; }
+  nav button { height: 36px; }
+  .cargo-scene { padding-top: 33px; }
+  .cargo-heading p { max-width: 230px; }
+  .cargo-shelf { grid-template-columns: repeat(2,minmax(0,1fr)); border-width: 6px; }
+  .cargo-object:nth-child(n) { border-right: 4px solid #705034; border-bottom: 6px solid #8b613d; }
+  .cargo-object:nth-child(2n) { border-right: 0; }
+  .cargo-object:nth-child(n+5) { border-bottom: 0; }
+  .cargo-tag strong { font-size: 12px; }
+}
+@media (prefers-reduced-motion:reduce) { .cargo-art { transition: none; } }

@@ -1,0 +1,32 @@
+/* Narrative screen: scenery first, dialogue at the lower edge. */
+body:has(#voyage.active){overflow:hidden;background:#25291f}
+body:has(#voyage.active)>header,body:has(#voyage.active)>footer{display:none}
+#voyage.active{height:100svh;min-height:0;width:100%;box-sizing:border-box;background-position:center center;border:6px solid #4b4636;box-shadow:inset 0 0 0 1px #c2af7e}
+#voyage.vn-scene{padding:0;gap:0}
+#voyage::before{background:linear-gradient(180deg,#15272b22,transparent 25%,transparent 75%,#1c221f18)!important}
+.vn-scene-title{display:none}
+.vn-top{position:absolute;z-index:5;top:0;left:0;right:0;display:flex;align-items:flex-start;justify-content:space-between;padding:18px 22px;background:none;pointer-events:none}
+.vn-top>*{pointer-events:auto}
+.vn-scene-plaque{color:#3d3b2c;background:#ede5d0ec url(paper.svg);border:4px double #746b4d;box-shadow:0 2px 8px #18221a40;padding:9px 24px;display:flex;align-items:center;gap:22px;letter-spacing:.16em;max-width:75%;font-size:14px}
+.vn-scene-plaque span{color:#7b6647;font-size:13px;border-right:1px solid #a99a79;padding-right:20px}.vn-scene-plaque strong{font-weight:400;font-size:17px}
+.vn-game-menu{position:relative}.vn-game-menu summary{width:54px;height:54px;border:4px double #c0ab7e;border-radius:9px;background:#393a2be6;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;cursor:pointer;box-shadow:0 3px 12px #15201850;list-style:none}.vn-game-menu summary::-webkit-details-marker{display:none}.vn-game-menu summary span{display:block;width:25px;height:2px;background:#dfcd9c}.vn-game-menu>div{position:absolute;right:0;top:64px;width:185px;padding:10px;background:#2a3028f5;border:1px solid #ab9669;box-shadow:0 9px 25px #15201860}.vn-game-menu button{display:block;width:100%;border:0;border-bottom:1px solid #a9946538;background:transparent;padding:13px 16px;text-align:left;font-size:16px}.vn-game-menu small{display:block;padding:13px 16px;font-size:12px;line-height:1.8;opacity:.6}
+#voyage .vn-dialogue{flex:0 0 auto;position:relative;box-sizing:border-box;width:100%;min-height:0;height:22svh;max-height:250px;margin:auto 0 0;padding:20px 5% 25px;color:#f1e1bf;background:linear-gradient(100deg,#252620e8,#29291ee3),url(brocade.svg);border:0;border-top:4px double #b3a076;box-shadow:0 -5px 25px #19201835;display:flex;flex-direction:column;justify-content:flex-start}
+#voyage .vn-dialogue::after{content:'';position:absolute;inset:7px 10px;border:1px solid #b6a06d40;pointer-events:none}
+#voyage .vn-name{position:static;display:block;align-self:flex-start;flex:none;background:none;border:none;padding:0 0 10px;color:#cdbb89;font-size:15px;letter-spacing:.2em}
+#voyage .vn-dialogue>p{font-size:clamp(17px,1.75vw,26px);line-height:1.9;letter-spacing:.09em;margin:0 70px 0 0;max-width:none;color:#f5e7c8;text-shadow:0 1px 3px #0004;cursor:pointer;overflow:auto}
+.vn-advance{position:absolute;bottom:17px;right:25px;font-size:14px;letter-spacing:.1em;color:#e2cfa1;background:none;border:0;border-bottom:1px solid #ad966a;padding:6px 0;z-index:2}
+#voyage .vn-options{position:absolute;right:5%;bottom:calc(100% + 24px);width:min(390px,85vw);display:flex;flex-direction:column;gap:9px;padding:18px;background:#252e27ed;border:1px solid #c3ad7c;box-shadow:0 8px 35px #15231860;z-index:6}
+#voyage .vn-options[hidden]{display:none!important}
+#voyage .vn-options>small{color:#c9b98e;font-size:14px;letter-spacing:.15em;margin-bottom:4px}
+#voyage .vn-options button{width:100%;min-width:0;box-sizing:border-box;font-size:16px;line-height:1.6;padding:12px 17px;border:1px solid #b09c6b80;background:#ebe0c8ed;color:#3e3b2c;transform:none;text-align:left}
+#voyage .vn-options button:hover,#voyage .vn-options button:focus-visible{background:#fff3d2;outline:2px solid #dfcb97;outline-offset:2px}
+.vn-scene>.vn-credit{position:absolute;right:20px;bottom:calc(min(22svh,250px) + 12px);margin:0;padding:4px 8px;background:#233127a3;font-size:11px;color:#f5e8ca;max-width:65%;z-index:1;opacity:.85}
+#voyage .vn-location-heading{margin:100px 5% 0;text-shadow:0 2px 12px #0008;flex:0 0 auto}
+#voyage .vn-location-heading h1{font-size:clamp(25px,3vw,40px);margin:8px 0}.vn-location-heading p{display:none}
+#voyage .vn-gallery{min-height:0;box-sizing:border-box;padding:20px 5% 35px;overflow:auto}
+#voyage .vn-artifact{flex:0 0 175px}#voyage .vn-artifact img{height:125px}
+#voyage.vn-map-scene{overflow:auto;padding-top:90px}
+.vn-map-layout{margin-top:5px}.vn-map-layout aside{max-height:calc(100svh - 130px);overflow:auto;box-sizing:border-box}
+.vn-evidence-slip{max-height:40svh;overflow:auto}
+@media(max-width:750px){#voyage.active{border-width:3px}.vn-top{padding:12px}.vn-scene-plaque{padding:8px 12px;gap:10px;letter-spacing:.05em;max-width:78%}.vn-scene-plaque span{font-size:12px;padding-right:10px}.vn-scene-plaque strong{font-size:14px}.vn-game-menu summary{width:43px;height:43px}.vn-game-menu>div{top:52px}#voyage .vn-dialogue{height:27svh;max-height:none;padding:14px 5% 30px}#voyage .vn-name{font-size:13px;padding-bottom:6px}#voyage .vn-dialogue>p{font-size:16px;line-height:1.8;letter-spacing:.04em;margin-right:0;padding-bottom:12px}.vn-advance{bottom:10px;right:18px;font-size:12px}.vn-scene>.vn-credit{bottom:calc(27svh + 9px);font-size:10px;max-width:80%}#voyage .vn-options{right:4%;bottom:calc(100% + 17px);padding:13px;box-sizing:border-box}#voyage .vn-options button{font-size:15px;padding:10px 12px}#voyage .vn-location-heading{margin-top:80px}#voyage .vn-location-heading h1{font-size:25px}#voyage .vn-artifact{flex-basis:145px}#voyage .vn-artifact img{height:105px}.vn-location-heading small{font-size:12px}#voyage .vn-gallery{padding-top:10px;padding-bottom:25px}.vn-evidence-slip{max-height:31svh}#voyage.vn-map-scene{padding-top:78px}.vn-map-layout aside{max-height:none}}
+@media(max-height:540px) and (min-width:751px){#voyage .vn-dialogue{height:28svh;padding:12px 5% 20px}#voyage .vn-dialogue>p{font-size:16px;line-height:1.65}#voyage .vn-name{font-size:12px;padding-bottom:4px}.vn-scene>.vn-credit{bottom:calc(28svh + 8px)}#voyage .vn-location-heading{margin-top:65px}#voyage .vn-artifact img{height:75px}#voyage .vn-gallery{padding-bottom:20px}}

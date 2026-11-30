@@ -1,0 +1,72 @@
+.role-scene, .narrative-scene {
+  background: radial-gradient(ellipse at 75% 15%,#a67e4540,transparent 65%),
+    repeating-linear-gradient(90deg, transparent 0 110px,#160e0a50 111px 114px),
+    linear-gradient(110deg,#253e36,#48392a);
+  color: #f5e7c8;
+  min-height: 740px;
+  padding: 55px 6% 40px;
+}
+.role-heading { max-width: 1080px; margin: auto; }
+.role-heading > span, .story-chapter { font-size: 14px; letter-spacing: .13em; color: #dfc28f; }
+.role-heading h1 { color: #f7e7c6; font-size: clamp(30px,4vw,53px); }
+.role-heading p { font-size: 17px; line-height: 1.8; color: #d9c9ab; }
+.role-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; max-width: 1080px; margin: 32px auto; }
+.role-card { text-align: left; padding: 33px; background: #eee0bf url("paper.svg"); border: 2px solid #bd9b63; color: #3c3427; box-shadow: 8px 10px 20px #100b074d; transition: transform .2s; }
+.role-card:hover { transform: translateY(-5px); }
+.role-icon { float: right; font: 70px Georgia,serif; color: #537062; }
+.role-card small { font-size: 14px; color: #8a5439; }
+.role-card h2 { font-size: 33px; margin: 28px 0 14px; }
+.role-card p { font-size: 16px; line-height: 1.9; max-width: 400px; }
+.role-card strong { display: block; border-top: 1px solid #c4ad84; padding-top: 17px; margin-top: 25px; font-size: 16px; font-weight: 500; }
+.story-context { max-width: 1080px; margin: 25px auto 0; color: #c6b99e; font-size: 13px; line-height: 1.8; }
+.narrative-scene { padding-top: 40px; }
+.story-chapter { max-width: 1080px; margin: auto; }
+.story-stage { display: grid; grid-template-columns: .7fr 1.3fr; align-items: center; gap: 45px; max-width: 1080px; margin: 42px auto 25px; }
+.npc-panel { text-align: center; }
+.npc-panel h2 { font-size: 22px; margin: 20px 0 10px; }
+.npc-panel p { font-size: 15px; color: #d2b98d; }
+.npc-avatar { position: relative; height: 280px; width: 220px; margin: auto; }
+.npc-face { position: absolute; width: 114px; height: 135px; left: 53px; top: 38px; border-radius: 44% 44% 47% 47%; background: #dfb785; border: 3px solid #a67b50; z-index: 2; }
+.npc-hat { position: absolute; width: 142px; height: 60px; border-radius: 70% 70% 12% 12%; background: #324b3e; border-bottom: 10px solid #ba925c; top: 10px; left: 39px; z-index: 3; }
+.sailor .npc-hat { background: #c0a36d; height: 38px; top: 22px; border-bottom-color: #6c4733; width: 166px; left: 27px; }
+.npc-eyes { display: block; margin-top: 47px; color: #54402a; font-size: 21px; }
+.npc-smile { display: block; font-size: 30px; color: #855d3b; line-height: 1; }
+.npc-coat { position: absolute; width: 210px; height: 143px; bottom: 0; left: 5px; background: #527263; border: 3px solid #273f32; border-radius: 43% 43% 5px 5px; }
+.sailor .npc-coat { background: #6e8590; border-color: #354e58; }
+.npc-coat span { display: block; margin-top: 58px; font-size: 44px; color: #e1c58e; }
+.story-dialogue { background: #eee0bf url("paper.svg"); padding: 32px; box-shadow: 7px 12px 25px #110b0750; border: 1px solid #b99b65; color: #443827; }
+#storySpeaker { font-size: 15px; color: #93543c; border-bottom: 1px solid #c7ab7b; padding-bottom: 8px; display: inline-block; }
+.story-dialogue h1 { font-size: clamp(26px,3vw,38px); margin: 22px 0; }
+#storyText { min-height: 145px; font-size: 19px; line-height: 2; color: #594932; }
+.story-controls { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-top: 26px; border-top: 1px solid #c7af87; padding-top: 19px; }
+.story-controls button, .story-switch { font-size: 15px; padding: 11px 15px; border: 1px solid #8c7858; }
+#storyNext { background: #345444; color: #f3e4c4; border-color: #345444; }
+#storyBack:disabled { opacity: .4; cursor: default; }
+#storyProgress { font-size: 13px; color: #927952; white-space: nowrap; }
+.story-switch { display: block; margin: 20px auto; color: #eed9b1; border-color: #aa9169; }
+#journeyBar { margin: 0 3.5% 22px; padding: 22px; background: #e6d1a8 url("paper.svg"); border: 1px solid #bfa070; display: grid; grid-template-columns: 1fr auto; gap: 15px; }
+#journeyBar[hidden] { display: none; }
+#journeyBar h2 { margin: 8px 0; font-size: 25px; }
+#journeyBar p { margin: 0; line-height: 1.8; font-size: 15px; max-width: 860px; }
+#journeyBar > div > span { font-size: 14px; color: #8a5939; }
+.journey-actions { display: flex; flex-direction: column; justify-content: center; gap: 14px; }
+.journey-actions button, .journey-stops button { border: 1px solid #b39465; padding: 9px 13px; font-size: 14px; background: #f2e3c6; }
+.journey-stops { grid-column: span 2; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.journey-note { grid-column: span 2; font-size: 13px!important; color: #7c6748; }
+@media(max-width:750px) {
+  .role-cards { grid-template-columns: 1fr; }
+  .role-scene, .narrative-scene { padding: 30px 5%; }
+  .role-card { padding: 24px; }
+  .story-stage { grid-template-columns: 1fr; gap: 15px; margin-top: 25px; }
+  .npc-avatar { transform: scale(.6); transform-origin: bottom center; margin-top: -105px; }
+  .npc-panel p { display: none; }
+  .npc-panel h2 { margin-top: 10px; font-size: 18px; }
+  .story-dialogue { padding: 23px; }
+  #storyText { font-size: 17px; min-height: 0; }
+  #journeyBar { grid-template-columns: 1fr; }
+  .journey-stops, .journey-note { grid-column: auto; }
+  .journey-actions { flex-direction: row; justify-content: space-between; align-items: center; }
+  .story-controls { gap: 7px; }
+  .story-controls button { padding: 10px; font-size: 14px; }
+}
+@media(prefers-reduced-motion:reduce) { .role-card { transition: none; } }

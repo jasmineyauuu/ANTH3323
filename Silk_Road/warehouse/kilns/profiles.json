@@ -1,0 +1,521 @@
+[
+  {
+    "key": "潮州窰",
+    "title": "潮州窰",
+    "region": "廣東潮州・筆架山地區",
+    "coords": [
+      23.66,
+      116.64
+    ],
+    "era": "宋",
+    "wares": "白瓷、青瓷、影青瓷；碗、盤、盒、瓶與造像",
+    "markets": [
+      "日本",
+      "東南亞"
+    ],
+    "intro": "韓江東岸的筆架山窰群，沿山坡排列，宋代以日用瓷及造像等產品參與區域市場。薄釉、劃花與多種釉色，呈現潮州窰的產品面貌。",
+    "trade": "日本和東南亞的考古發現中有筆架山窰產品。館藏對照中的潮州蓋盒殘片，原在柬埔寨吳哥採集，讓產地與海外發現可以互相對讀。",
+    "hongkong": "大磡村出土潮州窰青瓷碗殘件，可與本貨單的器型及海外殘片比較。",
+    "sources": [
+      {
+        "title": "粵港澳文旅資訊網・筆架山潮州窰遺址",
+        "url": "https://www.prdculture.org.cn/ygawlzxw/wzwhycr/202312/358d308f315b4ba894da024280c559cc.shtml"
+      },
+      {
+        "title": "史密森尼國立亞洲藝術博物館・潮州蓋盒殘片 FSC-P-442",
+        "url": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_FSC-P-442/"
+      }
+    ],
+    "photos": [
+      {
+        "image": "warehouse/kilns/chao-box.jpg",
+        "title": "潮州窰蓋盒底壁殘片",
+        "museum": "史密森尼國立亞洲藝術博物館",
+        "date": "南宋・1127–1279",
+        "url": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_FSC-P-442/",
+        "credit": "Freer Study Collection · FSC-P-442 · Gift of John A. Pope"
+      }
+    ],
+    "oldMap": "guangdong"
+  },
+  {
+    "key": "景德鎮窰",
+    "title": "景德鎮窰",
+    "region": "江西景德鎮",
+    "coords": [
+      29.29,
+      117.21
+    ],
+    "era": "宋元至明清",
+    "wares": "青白瓷、青花瓷；碗、盤、瓶、壺",
+    "markets": [
+      "日本",
+      "東南亞",
+      "東非"
+    ],
+    "intro": "宋元青白瓷以白裏泛青的釉色見長；元代以後青花瓷興盛，為不同地區市場生產器物。",
+    "trade": "青白瓷銷往日本、東南亞及東非。明代青花瓷進一步成為跨洲貿易商品，香港的出土資料呈現不同時期的流通。",
+    "hongkong": "大磡村、聖山有宋元青白瓷；竹篙灣的大量明代青花碎片，與另一階段的海貿相連。",
+    "sources": [
+      {
+        "title": "古物古蹟辦事處・景德鎮與香港出土的外銷瓷",
+        "url": "https://www.amo.gov.hk/tc/about-us/online-articles/20260806/index.html"
+      }
+    ],
+    "photos": [
+      {
+        "image": "warehouse/kilns/met-42486.jpg",
+        "title": "景德鎮青白瓷纏枝紋瓶",
+        "museum": "大都會藝術博物館",
+        "date": "13世紀晚期",
+        "url": "https://www.metmuseum.org/art/collection/search/42486",
+        "credit": "The Metropolitan Museum of Art · 23.182.1 · Public Domain"
+      }
+    ],
+    "oldMap": null
+  },
+  {
+    "key": "德化窰",
+    "title": "德化窰",
+    "region": "福建德化",
+    "coords": [
+      25.49,
+      118.24
+    ],
+    "era": "宋元至明清",
+    "wares": "青白瓷、白瓷；碗、罐、杯與造像",
+    "markets": [
+      "東南亞",
+      "歐洲"
+    ],
+    "intro": "德化窰位於福建山區，宋代已生產陶瓷。南宋青白瓷進入海外市場，明清白瓷則以潔白胎釉及造像著稱。",
+    "trade": "南宋已有海外銷售；17至18世紀白瓷經海路抵達歐洲。下方達摩像屬17世紀，供觀察這一窰業傳統後期的產品。",
+    "hongkong": "大磡村出土德化窰瓷片，與香港接收福建陶瓷的物質交流相連。",
+    "sources": [
+      {
+        "title": "V&A・Blanc de Chine — white porcelain from China",
+        "url": "https://www.vam.ac.uk/articles/blanc-de-chine-white-porcelain-from-china"
+      }
+    ],
+    "photos": [
+      {
+        "image": "warehouse/kilns/met-42547.jpg",
+        "title": "德化窰白瓷達摩坐像",
+        "museum": "大都會藝術博物館",
+        "date": "17世紀",
+        "url": "https://www.metmuseum.org/art/collection/search/42547",
+        "credit": "The Metropolitan Museum of Art · 63.176 · Public Domain"
+      }
+    ],
+    "oldMap": null
+  },
+  {
+    "key": "奇石窰",
+    "title": "奇石窰",
+    "region": "廣東佛山・南海地區",
+    "coords": [
+      23.1,
+      113.0
+    ],
+    "era": "宋",
+    "wares": "醬釉罐、瓶、碗、盤等日用陶瓷",
+    "markets": [
+      "東南亞"
+    ],
+    "intro": "佛山南海奇石窰與鄰近文頭嶺窰生產的醬釉罐，常被稱為「廣東罐」。肩部印文記錄酒名、宅號或年份。",
+    "trade": "研究者將南海I號出水罐與窰址標本作類型及科技比對，確認部分產品來自這一帶；它們連起生產地、廣州古港及海上船貨。",
+    "hongkong": "大磡村「紹興九年」陶片與聖山「大觀二年」陶片，為比較香港、廣州和沉船器物提供紀年線索。",
+    "sources": [
+      {
+        "title": "古物古蹟辦事處・醬釉陶片破解南海I號古沉船與香港關係",
+        "url": "https://www.amo.gov.hk/tc/about-us/online-articles/20230817/index.html"
+      }
+    ],
+    "photos": [
+      {
+        "image": "warehouse/kilns/qishi-jar.jpg",
+        "title": "南海I號「玉液春」印文醬釉罐",
+        "museum": "南海I號出水文物",
+        "date": "南宋",
+        "url": "https://www.amo.gov.hk/tc/about-us/online-articles/20230817/index.html",
+        "credit": "古物古蹟辦事處刊載；原圖：《南海I號沉船考古報告之二》"
+      }
+    ],
+    "oldMap": "guangdong"
+  },
+  {
+    "key": "長沙窰",
+    "title": "長沙窰",
+    "region": "湖南長沙・銅官地區",
+    "coords": [
+      28.48,
+      112.81
+    ],
+    "era": "唐",
+    "wares": "彩繪碗、執壺、人物貼塑器",
+    "markets": [
+      "東南亞"
+    ],
+    "intro": "長沙窰以彩繪、貼塑等裝飾及大量日用器著稱。人物執壺與花鳥、詩文等紋樣，為觀察唐代器物裝飾提供材料。",
+    "trade": "印尼勿里洞附近的黑石號沉船載有大量長沙窰器，與越窰等產品同船，呈現唐代遠洋運輸的船貨組合。",
+    "hongkong": "赤鱲角深灣村出土長沙窰瓷片，讓香港的唐代發現可與海外沉船及館藏比較。",
+    "sources": [
+      {
+        "title": "新加坡亞洲文明博物館・Tang Shipwreck",
+        "url": "https://www.nhb.gov.sg/acm/galleries/maritime-trade/tang-shipwreck"
+      }
+    ],
+    "photos": [
+      {
+        "image": "warehouse/kilns/met-42395.jpg",
+        "title": "長沙窰人物貼塑執壺",
+        "museum": "大都會藝術博物館",
+        "date": "約9世紀",
+        "url": "https://www.metmuseum.org/art/collection/search/42395",
+        "credit": "The Metropolitan Museum of Art · 1986.113 · Public Domain"
+      }
+    ],
+    "oldMap": null
+  },
+  {
+    "key": "越窰",
+    "title": "越窰",
+    "region": "浙江慈溪・上林湖地區",
+    "coords": [
+      30.12,
+      121.35
+    ],
+    "era": "唐宋",
+    "wares": "青瓷碗、盤、瓶與執壺",
+    "markets": [
+      "東南亞",
+      "日本"
+    ],
+    "intro": "越窰是浙江青瓷傳統的重要窰系，器物多見青綠色釉。底足的支墊痕與刻劃裝飾，有助觀察製作和裝燒工藝。",
+    "trade": "越窰器物在亞洲及非洲均有發現；黑石號也載有越窰青瓷，反映唐代瓷器由多個生產區匯入海運。",
+    "hongkong": "深灣村出土越窰青瓷片，可與館藏10至11世紀的龍紋碗對照器型、刻花及胎釉。",
+    "sources": [
+      {
+        "title": "大都會藝術博物館・越窰龍紋碗 18.56.36",
+        "url": "https://www.metmuseum.org/art/collection/search/39649"
+      },
+      {
+        "title": "新加坡亞洲文明博物館・Tang Shipwreck",
+        "url": "https://www.nhb.gov.sg/acm/galleries/maritime-trade/tang-shipwreck"
+      }
+    ],
+    "photos": [
+      {
+        "image": "warehouse/kilns/met-39649.jpg",
+        "title": "越窰青瓷龍紋碗",
+        "museum": "大都會藝術博物館",
+        "date": "10–11世紀",
+        "url": "https://www.metmuseum.org/art/collection/search/39649",
+        "credit": "The Metropolitan Museum of Art · 18.56.36 · Public Domain"
+      }
+    ],
+    "oldMap": null
+  },
+  {
+    "key": "鋼綫灣窰",
+    "title": "鋼綫灣窰",
+    "region": "香港薄扶林・鋼綫灣",
+    "coords": [
+      22.264014,
+      114.130296
+    ],
+    "era": "唐（圖錄）",
+    "wares": "窰具、窰磚與窰業生產遺物",
+    "markets": [
+      "香港沿岸"
+    ],
+    "intro": "鋼綫灣窰位於香港島西岸。本庫收錄窰具與窰磚，從生產工具觀看沿岸窰業，而不只從成品出發。",
+    "trade": "這裡適合追問地方生產如何參與海岸生活。現有圖錄以窰業遺物為主，海外市場尚無明確記錄。",
+    "hongkong": "窰具與窰磚均可在香港海圖上定位，並與屯門的小欖窰爐遺址比較。",
+    "sources": [
+      {
+        "title": "古物古蹟辦事處・香港考古資料系統",
+        "url": "https://hkaas.amo.gov.hk/hkaas/artefactsearch.jsp"
+      }
+    ],
+    "photos": [],
+    "oldMap": "guangdong"
+  },
+  {
+    "key": "福建窰系",
+    "title": "福建窰系",
+    "region": "福建・泉州及周邊窰業區域",
+    "coords": [
+      25.05,
+      118.48
+    ],
+    "era": "宋元",
+    "wares": "青瓷水注、碗與白瓷等",
+    "markets": [
+      "東亞",
+      "東南亞",
+      "東非"
+    ],
+    "intro": "福建窰系涵蓋多個窰場，是圖錄使用的區域性分類。泉州周邊生產日用陶瓷，與港口腹地的手工業密切相連。",
+    "trade": "泉州的窰址、港口及沉船資料，反映日用陶瓷的大宗出口；磁灶與德化可另開貨單細看。",
+    "hongkong": "聖山三繫水注、墨書碗底及伙頭墳洲白瓷片，分別呈現福建陶瓷在香港的發現。",
+    "sources": [
+      {
+        "title": "泉州市海上絲綢之路申遺中心・磁灶窰址",
+        "url": "https://www.quanzhou.gov.cn/zfb/xxgk/ztxxgk/ggwhty/whssml/202305/t20230516_2880603.htm"
+      },
+      {
+        "title": "V&A・Blanc de Chine — white porcelain from China",
+        "url": "https://www.vam.ac.uk/articles/blanc-de-chine-white-porcelain-from-china"
+      }
+    ],
+    "photos": [
+      {
+        "image": "warehouse/kilns/cizao-site.jpg",
+        "title": "金交椅山窰址",
+        "museum": "泉州市海上絲綢之路申遺中心",
+        "date": "宋元窰址・現代照片",
+        "url": "https://www.quanzhou.gov.cn/zfb/xxgk/ztxxgk/ggwhty/whssml/202305/t20230516_2880603.htm",
+        "credit": "鄭文桂攝影／泉州市人民政府刊載"
+      },
+      {
+        "image": "warehouse/kilns/met-42547.jpg",
+        "title": "德化窰白瓷達摩坐像",
+        "museum": "大都會藝術博物館",
+        "date": "17世紀",
+        "url": "https://www.metmuseum.org/art/collection/search/42547",
+        "credit": "The Metropolitan Museum of Art · 63.176 · Public Domain"
+      }
+    ],
+    "oldMap": null
+  },
+  {
+    "key": "閩贛窰系",
+    "title": "閩贛窰系",
+    "region": "福建、江西交界窰業區域",
+    "coords": [
+      27.2,
+      117.3
+    ],
+    "era": "宋元",
+    "wares": "圖錄收錄藥王像等陶瓷造像",
+    "markets": [
+      "香港"
+    ],
+    "intro": "「閩贛」指福建與江西相關窰業的區域歸屬。本庫藥王像以這一分類收錄，可從器型與胎釉再作比較。",
+    "trade": "海上交流也涉及生活與信仰用品。造像與日用器的共存，提供理解聚落居民及器物流通的另一個角度。",
+    "hongkong": "聖山遺址出土藥王像，是本貨單對應的香港器物。",
+    "sources": [
+      {
+        "title": "古物古蹟辦事處・景德鎮與香港出土的外銷瓷",
+        "url": "https://www.amo.gov.hk/tc/about-us/online-articles/20260806/index.html"
+      }
+    ],
+    "photos": [],
+    "oldMap": null
+  },
+  {
+    "key": "磁灶窰",
+    "title": "磁灶窰",
+    "region": "福建晉江・磁灶金交椅山",
+    "coords": [
+      24.81,
+      118.49
+    ],
+    "era": "宋元",
+    "wares": "軍持、罐、壺等日用陶瓷",
+    "markets": [
+      "東亞",
+      "東南亞",
+      "南亞",
+      "西亞",
+      "東非"
+    ],
+    "intro": "磁灶窰利用山坡建龍窰，取土、淘洗、成型與燒造作坊相連。它是宋元泉州外銷陶瓷生產的重要組成。",
+    "trade": "陶瓷經梅溪運往江口碼頭，再由泉州商船輸出；沉船出水器物與海外發現，顯示其跨海市場。",
+    "hongkong": "聖山遺址出土磁灶窰軍持，可與福建的生產地和泉州的海運系統一同閱讀。",
+    "sources": [
+      {
+        "title": "泉州市海上絲綢之路申遺中心・磁灶窰址",
+        "url": "https://www.quanzhou.gov.cn/zfb/xxgk/ztxxgk/ggwhty/whssml/202305/t20230516_2880603.htm"
+      }
+    ],
+    "photos": [
+      {
+        "image": "warehouse/kilns/cizao-site.jpg",
+        "title": "金交椅山窰址",
+        "museum": "泉州市海上絲綢之路申遺中心",
+        "date": "宋元窰址・現代照片",
+        "url": "https://www.quanzhou.gov.cn/zfb/xxgk/ztxxgk/ggwhty/whssml/202305/t20230516_2880603.htm",
+        "credit": "鄭文桂攝影／泉州市人民政府刊載"
+      }
+    ],
+    "oldMap": null
+  },
+  {
+    "key": "大埔碗窰",
+    "title": "大埔碗窰",
+    "region": "香港大埔・上碗窰",
+    "coords": [
+      22.437342,
+      114.163893
+    ],
+    "era": "明清至20世紀初",
+    "wares": "青花碗、盤、杯與軍持",
+    "markets": [
+      "香港",
+      "東南亞"
+    ],
+    "intro": "大埔碗窰保存採礦、製泥及燒造等生產遺跡，是香港本地青花瓷生產的重要地點。",
+    "trade": "明清小艇沿河道接駁商船，瓷器經吐露港輸出東南亞；同時供應香港多處聚落，連接本地與海外市場。",
+    "hongkong": "「崇禎拾伍年造」碗底對應1642年，青花軍持則展示碗窰產品的器型範圍。",
+    "sources": [
+      {
+        "title": "古物古蹟辦事處・景德鎮與香港出土的外銷瓷",
+        "url": "https://www.amo.gov.hk/tc/about-us/online-articles/20260806/index.html"
+      }
+    ],
+    "photos": [
+      {
+        "image": "warehouse/kilns/wun-exhibition.jpg",
+        "title": "碗窰展覽與出土青花瓷",
+        "museum": "大埔上碗窰村展覽",
+        "date": "明清",
+        "url": "https://www.amo.gov.hk/tc/about-us/online-articles/20260806/index.html",
+        "credit": "古物古蹟辦事處藏／圖片來源：古物古蹟辦事處"
+      }
+    ],
+    "oldMap": "guangdong"
+  },
+  {
+    "key": "小欖窰",
+    "title": "小欖窰",
+    "region": "香港屯門・小欖",
+    "coords": [
+      22.367521,
+      114.008168
+    ],
+    "era": "唐",
+    "wares": "青釉碗、碟",
+    "markets": [
+      "香港沿岸"
+    ],
+    "intro": "小欖發現唐代窰爐遺跡及青釉瓷器。本庫收錄青釉碟與碗，讓觀眾觀察香港沿岸的生產活動。",
+    "trade": "在海絲研究中，小欖提供的是地方生產線索；產品的流通範圍仍可從更多出土比較研究。",
+    "hongkong": "小欖與龍鼓灘同屬屯門唐代窰業的考古材料，可配合珠江口位置理解海岸生產環境。",
+    "sources": [
+      {
+        "title": "古物古蹟辦事處・屯門考古發現：歷史時代",
+        "url": "https://www.amo.gov.hk/tc/archaeology/recent-archaeology/tuen-mun/historical-periods/index.html"
+      }
+    ],
+    "photos": [],
+    "oldMap": "guangdong"
+  },
+  {
+    "key": "東南亞陶瓷",
+    "title": "東南亞陶瓷",
+    "region": "泰國與東南亞窰業區域",
+    "coords": [
+      17.02,
+      99.7
+    ],
+    "era": "明代相關出土；區域比較",
+    "wares": "儲存罐、碗與青釉、褐釉陶瓷",
+    "markets": [
+      "東南亞",
+      "香港"
+    ],
+    "intro": "東南亞陶瓷涵蓋不同國家和窰場。貨單以泰國素可泰作區域比較，同時保留沙咀出土陶片的原有分類。",
+    "trade": "素可泰陶瓷在海上沉船中有發現；不同生產地的器物進入同一海域，顯示海路上的多向交流。",
+    "hongkong": "沙咀出土東南亞陶片，可與館藏泰國瓷碗比較；本庫的泰國陶器圖另列為對照資料。",
+    "sources": [
+      {
+        "title": "大都會藝術博物館・素可泰窰火焰日輪紋碗",
+        "url": "https://www.metmuseum.org/art/collection/search/828453"
+      }
+    ],
+    "photos": [
+      {
+        "image": "warehouse/kilns/met-828453.jpg",
+        "title": "素可泰窰火焰日輪紋碗",
+        "museum": "大都會藝術博物館",
+        "date": "14–15世紀",
+        "url": "https://www.metmuseum.org/art/collection/search/828453",
+        "credit": "The Metropolitan Museum of Art · 2019.570.8 · Public Domain"
+      }
+    ],
+    "oldMap": null
+  },
+  {
+    "key": "龍泉窰",
+    "title": "龍泉窰",
+    "region": "浙江龍泉",
+    "coords": [
+      28.07,
+      119.14
+    ],
+    "era": "宋元至明",
+    "wares": "青瓷碗、盤、瓶與香爐",
+    "markets": [
+      "東南亞",
+      "南亞",
+      "西亞",
+      "東非"
+    ],
+    "intro": "龍泉窰青瓷以青綠釉色著稱，宋元以後成為廣泛流通的陶瓷。厚釉、器型及底足，是辨識時可以比較的特徵。",
+    "trade": "印度洋沿岸大量出土龍泉青瓷，連起東南亞、南亞、西亞與東非的消費地，展現跨區海運規模。",
+    "hongkong": "圖鑑中的龍泉香爐可與大都會博物館12世紀青瓷瓶對看，區分同一窰系的器型與釉色變化。",
+    "sources": [
+      {
+        "title": "Wu et al.・Longquan celadon: a quantitative archaeological analysis（2023）",
+        "url": "https://doi.org/10.1080/00438243.2023.2216183"
+      }
+    ],
+    "photos": [
+      {
+        "image": "warehouse/kilns/met-50235.jpg",
+        "title": "龍泉窰青瓷瓶",
+        "museum": "大都會藝術博物館",
+        "date": "12世紀",
+        "url": "https://www.metmuseum.org/art/collection/search/50235",
+        "credit": "The Metropolitan Museum of Art · 17.118.28 · Public Domain"
+      }
+    ],
+    "oldMap": null
+  },
+  {
+    "key": "建窰",
+    "title": "建窰",
+    "region": "福建南平・建陽地區",
+    "coords": [
+      27.33,
+      118.1
+    ],
+    "era": "宋",
+    "wares": "黑釉茶盞；兔毫等窰變釉",
+    "markets": [
+      "日本"
+    ],
+    "intro": "建窰以厚重胎體和黑釉茶盞著稱，釉面可呈現細長條紋等窰變效果，與宋代飲茶文化密切相關。",
+    "trade": "建盞曾輸往日本，並隨僧侶活動傳播。日本稱這類茶器為「天目」，呈現器物、宗教與茶文化的相遇。",
+    "hongkong": "聖山出土黑釉茶盞可作器型與釉色對照；本庫依原圖錄保留它的窰口分類。",
+    "sources": [
+      {
+        "title": "大都會藝術博物館・建窰茶盞 29.100.226",
+        "url": "https://www.metmuseum.org/art/collection/search/42457"
+      }
+    ],
+    "photos": [
+      {
+        "image": "warehouse/kilns/met-42457.jpg",
+        "title": "建窰黑釉茶盞",
+        "museum": "大都會藝術博物館",
+        "date": "11–12世紀",
+        "url": "https://www.metmuseum.org/art/collection/search/42457",
+        "credit": "The Metropolitan Museum of Art · 29.100.226 · Public Domain"
+      }
+    ],
+    "oldMap": null
+  }
+]
