@@ -12,7 +12,8 @@
     "original": "warehouse/p01-01.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "潮州窰"
+    "kiln": "潮州窰",
+    "displayDescription": "宋代潮州窰青瓷碗殘件，大磡村遺址出土。長10.3、闊5.6、厚0.9。"
   },
   {
     "id": "p01-02",
@@ -27,7 +28,8 @@
     "original": "warehouse/p01-02.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "景德鎮窰"
+    "kiln": "景德鎮窰",
+    "displayDescription": "宋代景德鎮窰瓷片，大磡村遺址出土。長4.6、闊4.5、厚1.0。"
   },
   {
     "id": "p01-03",
@@ -42,7 +44,8 @@
     "original": "warehouse/p01-03.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "德化窰"
+    "kiln": "德化窰",
+    "displayDescription": "宋代德化窰瓷片，大磡村遺址出土。"
   },
   {
     "id": "p02-01",
@@ -57,7 +60,8 @@
     "original": "warehouse/p02-01.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "奇石窰"
+    "kiln": "奇石窰",
+    "displayDescription": "奇石窰醬釉陶片，上有「紹興九年」（1139年）銘文，屬廣東罐碎片。香港出土的部分廣東罐陶片，其銘文與南海I號沉船出水器物相似，提供比較香港與海上船貨的線索。"
   },
   {
     "id": "p02-02",
@@ -72,7 +76,8 @@
     "original": "warehouse/p02-02.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "長沙窰"
+    "kiln": "長沙窰",
+    "displayDescription": "唐代長沙窰瓷片，赤鱲角深灣村出土，器表可見人物貼塑裝飾。長沙窰器物亦在埃及、阿曼等地有發現，反映這一窰系的遠距離流通。"
   },
   {
     "id": "p02-03",
@@ -87,7 +92,8 @@
     "original": "warehouse/p02-03.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "其他器物與檔案"
+    "kiln": "其他器物與檔案",
+    "displayDescription": "「貨泉」銅錢，赤鱲角深灣村遺址出土。厚0.1、直徑2.1。"
   },
   {
     "id": "p02-04",
@@ -102,7 +108,8 @@
     "original": "warehouse/p02-04.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "其他器物與檔案"
+    "kiln": "其他器物與檔案",
+    "displayDescription": "「開元通寶」銅錢，赤鱲角深灣村遺址出土。厚0.2、直徑2.4。"
   },
   {
     "id": "p03-01",
@@ -117,7 +124,8 @@
     "original": "warehouse/p03-01.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "長沙窰"
+    "kiln": "長沙窰",
+    "displayDescription": "唐代長沙窰瓷片，赤鱲角深灣村遺址出土。高9.0、底徑5.4。"
   },
   {
     "id": "p03-02",
@@ -132,7 +140,8 @@
     "original": "warehouse/p03-02.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "越窰"
+    "kiln": "越窰",
+    "displayDescription": "唐代越窰青瓷片，赤鱲角深灣村遺址出土。長15.1、闊13.2、厚6.1。"
   },
   {
     "id": "p03-03",
@@ -147,7 +156,8 @@
     "original": "warehouse/p03-03.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "鋼綫灣窰"
+    "kiln": "鋼綫灣窰",
+    "displayDescription": "唐代陶製窰具，鋼綫灣窰遺址出土。長5.8、闊4.1、高6.7。窰具是陶瓷燒造過程使用的生產工具。"
   },
   {
     "id": "p03-04",
@@ -162,7 +172,8 @@
     "original": "warehouse/p03-04.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "鋼綫灣窰"
+    "kiln": "鋼綫灣窰",
+    "displayDescription": "唐代陶製窰具，鋼綫灣窰遺址出土。長6.5、闊6.1、高12.0。"
   },
   {
     "id": "p04-01",
@@ -177,7 +188,8 @@
     "original": "warehouse/p04-01.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "鋼綫灣窰"
+    "kiln": "鋼綫灣窰",
+    "displayDescription": "唐代陶製窰磚，鋼綫灣窰遺址出土。長12.2、闊11.2、厚4.3。與窰具一起呈現當地窰業生產的痕跡。"
   },
   {
     "id": "p04-02",
@@ -192,7 +204,8 @@
     "original": "warehouse/p04-02.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "其他器物與檔案"
+    "kiln": "其他器物與檔案",
+    "displayDescription": "宋皇臺聖山原是九龍灣畔臨海的小山崗。山頂巨石刻有「宋王臺」三字，紀念南宋末年兩位幼主的經歷。聖山遭夷平後，刻字石塊經切割，於1956年遷至現時宋王臺花園展示。九龍灣一帶也是南宋閩粵海上交通與陶瓷集散的地點。"
   },
   {
     "id": "p04-03",
@@ -207,7 +220,8 @@
     "original": "warehouse/p04-03.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "窰口未詳"
+    "kiln": "窰口未詳",
+    "displayDescription": "宋皇臺聖山遺址出土的黑釉茶盞（左）和鷓鴣斑釉盞殘片（右）。茶盞的釉在高溫燒製下會產生變化和變色，釉面呈現淺色紋理。聖山出土的黑釉盞帶有淺色斑點；另一茶盞的紋飾形似鷓鴣胸前斑點，稱為「鷓鴣斑」。"
   },
   {
     "id": "p05-01",
@@ -222,7 +236,8 @@
     "original": "warehouse/p05-01.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "福建窰系"
+    "kiln": "福建窰系",
+    "displayDescription": "青瓷三繫水注，宋元時期（960–1368年），福建窰口產品，聖山遺址出土。"
   },
   {
     "id": "p05-02",
@@ -237,7 +252,8 @@
     "original": "warehouse/p05-02.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "閩贛窰系"
+    "kiln": "閩贛窰系",
+    "displayDescription": "藥王像，宋元時期（960–1368年），閩贛窰口產品，聖山遺址出土。"
   },
   {
     "id": "p05-03",
@@ -252,7 +268,8 @@
     "original": "warehouse/p05-03.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "磁灶窰"
+    "kiln": "磁灶窰",
+    "displayDescription": "聖山遺址出土的軍持，屬宋元時期福建磁灶窰產品。軍持是東南亞伊斯蘭教徒常用的盛水器，為研究福建製成品、香港及東南亞之間的海上流通提供線索。"
   },
   {
     "id": "p06-01",
@@ -267,7 +284,8 @@
     "original": "warehouse/p06-01.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "福建窰系"
+    "kiln": "福建窰系",
+    "displayDescription": "墨書「高綱司」青釉碗底，宋元時期福建窰口產品，聖山遺址出土。宋代沿用唐代「綱運法」，由官兵分批分段押送貨物；「綱司」為負責綱運的人員。碗底墨書留下了研究當時物流運輸的線索。"
   },
   {
     "id": "p06-02",
@@ -282,7 +300,8 @@
     "original": "warehouse/p06-02.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "窰口未詳"
+    "kiln": "窰口未詳",
+    "displayDescription": "戳印北宋「大觀二年」（1108年）的廣東罐陶片，聖山遺址出土。廣東罐常見於沿海港口及沉船遺址，可用來比較香港與其他海上貿易地點的物質聯繫。"
   },
   {
     "id": "p07-01",
@@ -297,7 +316,8 @@
     "original": "warehouse/p07-01.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "景德鎮窰"
+    "kiln": "景德鎮窰",
+    "displayDescription": "竹篙灣出土數以萬計明代中葉的景德鎮民窰青花瓷碎片。明代海禁背景下，學者推測竹篙灣可能曾是瓷器轉運與走私地點：貨物由小艇接駁遠洋船隻，破損器物則在當地棄置。"
   },
   {
     "id": "p07-02",
@@ -312,7 +332,8 @@
     "original": "warehouse/p07-02.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "景德鎮窰"
+    "kiln": "景德鎮窰",
+    "displayDescription": "竹篙灣出土青花碗的內外紋樣。當地部分器物屬質量較好的外銷瓷，紋飾多樣，提供觀察明代瓷器產品與海外市場的材料。"
   },
   {
     "id": "p07-03",
@@ -327,7 +348,8 @@
     "original": "warehouse/p07-03.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "景德鎮窰"
+    "kiln": "景德鎮窰",
+    "displayDescription": "竹篙灣位於大嶼山東北角，1975年發現後曾多次發掘。出土陶瓷以明代中期成化至正德年間（1465–1521年）的青花瓷為主，也有甜白瓷、龍泉或廣東青瓷，以及少量東南亞陶瓷碎片。"
   },
   {
     "id": "p08-01",
@@ -342,7 +364,8 @@
     "original": "warehouse/p08-01.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "東南亞陶瓷"
+    "kiln": "東南亞陶瓷",
+    "displayDescription": "東南亞陶器對照圖。竹篙灣出土東南亞陶瓷約佔陶瓷遺存0.7%，年代集中於15至16世紀，包括Bau-Malay陶罐、西薩查那萊炻陶罐、邦拉詹褐釉罐、越南青瓷與少量越南青花。多屬儲存用實用器皿，與中國瓷器共出，呈現華南與東南亞的海上交流。"
   },
   {
     "id": "p08-02",
@@ -357,7 +380,8 @@
     "original": "warehouse/p08-02.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "其他器物與檔案"
+    "kiln": "其他器物與檔案",
+    "displayDescription": "明代木船殘件，西貢沙咀遺址出土。長49.5、闊31.0、厚3.2。"
   },
   {
     "id": "p09-01",
@@ -372,7 +396,8 @@
     "original": "warehouse/p09-01.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "東南亞陶瓷"
+    "kiln": "東南亞陶瓷",
+    "displayDescription": "明代東南亞陶片，西貢沙咀遺址出土。長13.9、闊14.3、厚0.9。"
   },
   {
     "id": "p09-02",
@@ -387,7 +412,8 @@
     "original": "warehouse/p09-02.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "東南亞陶瓷"
+    "kiln": "東南亞陶瓷",
+    "displayDescription": "明代東南亞陶片，西貢沙咀遺址出土。長12.8、闊8.5、高5.0、厚0.8。"
   },
   {
     "id": "p10-01",
@@ -402,7 +428,8 @@
     "original": "warehouse/p10-01.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "東南亞陶瓷"
+    "kiln": "東南亞陶瓷",
+    "displayDescription": "明代東南亞陶片，西貢沙咀遺址出土。長6.2、闊5.0、厚0.5。"
   },
   {
     "id": "p10-02",
@@ -417,7 +444,8 @@
     "original": "warehouse/p10-02.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "其他器物與檔案"
+    "kiln": "其他器物與檔案",
+    "displayDescription": "南宋至元代（12–14世紀）船錨碇石，在糧船灣附近海床發現。碇石是木石錨的石製部件，與木爪結合，用於帆船停泊時固定船體。相似形制亦見於福建、廣東、日本和韓國水域。附近同時發現19世紀青花瓷片，兩者年代不同，反映海床物件可能受到水流搬移。"
   },
   {
     "id": "p13-01",
@@ -432,7 +460,8 @@
     "original": "warehouse/p13-01.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "福建窰系"
+    "kiln": "福建窰系",
+    "displayDescription": "2016年水下考古在糧船灣南面約900米的伙頭墳洲對開水域，發現三件元代白瓷片，應屬福建窰系。這批發現為研究宋元西貢海域與對外海上交通的關係提供材料。"
   },
   {
     "id": "p14-01",
@@ -447,7 +476,8 @@
     "original": "warehouse/p14-01.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "其他器物與檔案"
+    "kiln": "其他器物與檔案",
+    "displayDescription": "西貢沙咀古船及周圍出土的瑪瑙和琉璃珠。木船殘件的碳十四測年介乎1220至1430年；周圍陶瓷包括明代中葉青花、單色釉器及東南亞陶瓷。珠飾可能來自中東，呈現中國、東南亞與更遠地區之間的物質交流。"
   },
   {
     "id": "p14-02",
@@ -462,7 +492,8 @@
     "original": "warehouse/p14-02.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "其他器物與檔案"
+    "kiln": "其他器物與檔案",
+    "displayDescription": "1981年拍攝的碗窰全景，紅圈標示窰場範圍。碗窰位於大埔墟西南面，保存瓷土礦洞、水碓、牛碾、淘洗池、製坯場、曬場與龍窰等生產遺跡。後山河流通往海岸，便利瓷器經水路運出。"
   },
   {
     "id": "p15-01",
@@ -477,7 +508,8 @@
     "original": "warehouse/p15-01.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "大埔碗窰"
+    "kiln": "大埔碗窰",
+    "displayDescription": "碗窰出土的青花軍持。碗窰產品可由小艇接駁商船，經吐露港輸往香港、珠江三角洲及東南亞。軍持是伊斯蘭教徒常用的盛水器，其出土為研究碗窰與南洋市場的聯繫提供線索。東龍洲、藍地、九龍寨城及聖山等地亦有碗窰青花瓷的發現。"
   },
   {
     "id": "p16-01",
@@ -492,7 +524,8 @@
     "original": "warehouse/p16-01.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "大埔碗窰"
+    "kiln": "大埔碗窰",
+    "displayDescription": "碗窰遺址出土的青花碗殘片，底書「崇禎拾伍年造」，對應1642年。這一年款為大埔碗窰在明末已燒製青花瓷提供年代證據。"
   },
   {
     "id": "p17-01",
@@ -507,7 +540,8 @@
     "original": "warehouse/p17-01.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "其他器物與檔案"
+    "kiln": "其他器物與檔案",
+    "displayDescription": "龍津石橋建於清代1873至1875年，位於九龍灣海旁，長約200米、闊2.6米。「龍津」寓意聚龍通津、通達水陸。石橋連接陸上與海上交通，與九龍灣商船停泊、補給、維修及沿岸交易的發展相連。"
   },
   {
     "id": "p18-01",
@@ -522,7 +556,8 @@
     "original": "warehouse/p18-01.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "其他器物與檔案"
+    "kiln": "其他器物與檔案",
+    "displayDescription": "龍鼓灘發現的唐代窰爐遺跡，為研究屯門沿海生產活動提供考古材料。"
   },
   {
     "id": "p19-01",
@@ -537,7 +572,8 @@
     "original": "warehouse/p19-01.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "小欖窰"
+    "kiln": "小欖窰",
+    "displayDescription": "唐代青釉瓷碟，小欖出土。高1.9、口沿13.4。"
   },
   {
     "id": "p19-02",
@@ -552,7 +588,8 @@
     "original": "warehouse/p19-02.jpeg",
     "source": "ANTH3323 遺址出土・課堂資料",
     "credit": "",
-    "kiln": "小欖窰"
+    "kiln": "小欖窰",
+    "displayDescription": "唐代青釉瓷碗，小欖出土。高2.6、口沿8.7、底徑5.6。"
   },
   {
     "id": "tung-chung-battery",
@@ -567,6 +604,7 @@
     "original": "warehouse/tung-chung-battery.jpg",
     "source": "《廣東通志》",
     "credit": "歷史記載：《廣東通志》。照片保留原圖署名。",
-    "kiln": "其他器物與檔案"
+    "kiln": "其他器物與檔案",
+    "displayDescription": "根據《廣東通志》記載，嘉慶二十二年（一八一七年）曾在大嶼山東涌石獅山腳建造兩座炮臺。圖中為東涌小炮臺遺址，可見石砌牆體及其面向海灣的地理位置。"
   }
 ]
